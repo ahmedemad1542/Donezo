@@ -1,0 +1,1 @@
+enum StatsPeriodType { week, month }

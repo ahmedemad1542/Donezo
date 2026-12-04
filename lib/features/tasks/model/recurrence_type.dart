@@ -1,0 +1,1 @@
+enum RecurrenceType { daily, weekly }

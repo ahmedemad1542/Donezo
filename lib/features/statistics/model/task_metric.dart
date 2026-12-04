@@ -1,0 +1,1 @@
+enum TaskMetric { completions, percentage }
