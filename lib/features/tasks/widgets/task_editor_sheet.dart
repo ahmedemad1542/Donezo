@@ -52,7 +52,7 @@ class _TaskEditorSheetState extends State<_TaskEditorSheet> {
     Navigator.of(context).pop((
       title: title,
       notes: _notesController.text.trim(),
-    ));
+    ),);
   }
 
   @override

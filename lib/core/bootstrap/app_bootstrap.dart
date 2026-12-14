@@ -11,7 +11,7 @@ class AppBootstrap extends StatefulWidget {
     super.key,
     required this.initialize,
     required this.appBuilder,
-    this.minimumSplash = const Duration(milliseconds: 1600),
+    this.minimumSplash = const Duration(milliseconds: 2800),
   });
 
   final Future<void> Function() initialize;

@@ -15,16 +15,16 @@ class _SplashViewState extends State<SplashView>
     with SingleTickerProviderStateMixin {
   late final AnimationController _controller = AnimationController(
     vsync: this,
-    duration: const Duration(milliseconds: 1500),
+    duration: const Duration(milliseconds: 2800),
   );
   late final CurvedAnimation _logo = CurvedAnimation(
     parent: _controller,
     curve: const Interval(0, 0.5, curve: Curves.easeOutBack),
   );
   late final CurvedAnimation _check = CurvedAnimation(
-    parent: _controller,
-    curve: const Interval(0.35, 0.8, curve: Curves.easeInOut),
-  );
+  parent: _controller,
+  curve: const Interval(0.35, 0.8, curve: Curves.easeOutCubic),
+);
   late final CurvedAnimation _text = CurvedAnimation(
     parent: _controller,
     curve: const Interval(0.6, 1, curve: Curves.easeOut),
@@ -57,7 +57,7 @@ class _SplashViewState extends State<SplashView>
     final textTheme = Theme.of(context).textTheme;
 
     return Semantics(
-      label: 'Daily Tasks',
+      label: 'Donezo',
       child: Scaffold(
         backgroundColor: SplashView.topColor,
         body: DecoratedBox(
@@ -97,7 +97,7 @@ class _SplashViewState extends State<SplashView>
                     child: Column(
                       children: [
                         Text(
-                          'Daily Tasks',
+                          'Donezo',
                           style: textTheme.headlineSmall?.copyWith(
                             color: Colors.white,
                           ),

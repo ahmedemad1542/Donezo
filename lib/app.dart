@@ -50,7 +50,7 @@ class App extends StatelessWidget {
                     previous.themeMode != current.themeMode,
                 builder: (context, state) {
                   return MaterialApp.router(
-                    title: 'Daily Tasks',
+                    title: 'Donezo',
                     debugShowCheckedModeBanner: false,
                     theme: AppTheme.light,
                     darkTheme: AppTheme.dark,
